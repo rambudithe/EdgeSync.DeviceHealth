@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Track device heartbeat freshness, reported faults and explicit disconnects in .NET 8.</Description>
+    <PackageTags>iot;heartbeat;monitoring;telemetry;edge</PackageTags>
+    <RepositoryUrl>https://github.com/rambudithe/EdgeSync.DeviceHealth</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageProjectUrl>https://github.com/rambudithe/EdgeSync.DeviceHealth</PackageProjectUrl>
+    <PackageReleaseNotes>Initial release with heartbeat timeouts, explicit disconnects, fault reporting and recovery by device session.</PackageReleaseNotes>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>
